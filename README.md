@@ -71,5 +71,3 @@ python -m pytest        # the tests
 ```
 
 `soil.py` holds the data checks, the models and the test methods.
-
-Built in December 2026 with the help of an AI assistant.
